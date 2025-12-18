@@ -1,0 +1,21 @@
+.heading {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  height: 100px;
+}
+#zurag {
+  background-image: url(zurag/A-Gentle-Introduction-to-the-Random-Walk-for-Times-Series-Forecasting-with-Python.jpg);
+  height: 250px;
+  width: 300px;
+}
+.intro {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  justify-content: center;
+}
+.none {
+  display: none;
+}
